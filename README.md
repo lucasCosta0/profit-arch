@@ -65,8 +65,6 @@ git clone https://github.com/lucasCosta0/profit-arch.git
 cd profit-arch
 ```
 
-Replace `YOUR_USERNAME` with the GitHub account hosting this repository.
-
 ### 2. Obtain the official Profit RPM
 
 Download the official Profit RPM from Nelogica or your authorized broker distribution channel.
